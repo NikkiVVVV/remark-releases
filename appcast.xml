@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.26</title>
-      <pubDate>Mon, 30 Nov 2026 08:21:16 +0000</pubDate>
-      <sparkle:version>106</sparkle:version>
-      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
+      <title>Remark 0.1.27</title>
+      <pubDate>Mon, 30 Nov 2026 08:44:06 +0000</pubDate>
+      <sparkle:version>107</sparkle:version>
+      <sparkle:shortVersionString>0.1.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>Обновили словарь. Теперь можно надиктовать дизайнеру про паддинги и не втягивать в переписку бухгалтерию. Заодно исправили несколько ошибок.
+      <description>Исправили несколько ошибок.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.26/Remark-arm64.dmg" length="21323264" type="application/octet-stream" sparkle:edSignature="pebSnWOqdP3BXiefckAplynKKH8M5nZDrWdm7QhahnZ9LO/9DXt027D+OUWEjQP9+16txcgmBIUp+3PwbD8GCw=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.27/Remark-arm64.dmg" length="21325824" type="application/octet-stream" sparkle:edSignature="Pg7rLL4V28LxWjd0TXh0aTsUVNoxxh0iR6ky4SYadZOp0781qFh16Kb8MjizNEtrVDCt8y01adD65TZpgHiMAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9WAF4EeWemF02De67/ZUssIRDTmELFLj/HIZMke+SbHUsTObglCkS0qPYV4TUQuap0kxqiyq4bvYKA8PpG2pBw==
-length: 1318
+edSignature: OKGP0ZpM1olkiZ7VrqtlLsRIBlU+HuKcaEC4oEwJv+SteHXKQH+3UT56xWComoAhalcYAZbUQujFZn9MbmL4AQ==
+length: 1109
 -->
