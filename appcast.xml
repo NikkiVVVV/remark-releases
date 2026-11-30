@@ -4,19 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.25</title>
-      <pubDate>Wed, 25 Nov 2026 19:50:05 +0000</pubDate>
-      <sparkle:version>66</sparkle:version>
-      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
+      <title>Remark 0.1.26</title>
+      <pubDate>Mon, 30 Nov 2026 08:21:16 +0000</pubDate>
+      <sparkle:version>106</sparkle:version>
+      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>Remark 0.1.25
-
-- Remark отправляет аналитику раз в сутки или раньше, если накопилось 250 событий. Очередь сохраняется между запусками.
+      <description>Обновили словарь. Теперь можно надиктовать дизайнеру про паддинги и не втягивать в переписку бухгалтерию. Заодно исправили несколько ошибок.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.25/Remark-arm64.dmg" length="20964864" type="application/octet-stream" sparkle:edSignature="MEyPnI5vhEOwMkgwf9dE/V91FTDhplXnKSsdFMs2f9D69pnRsu2cMoRQWgeZukiELddfgYpIgVZjdLfqzPU3Cg=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.26/Remark-arm64.dmg" length="21323264" type="application/octet-stream" sparkle:edSignature="pebSnWOqdP3BXiefckAplynKKH8M5nZDrWdm7QhahnZ9LO/9DXt027D+OUWEjQP9+16txcgmBIUp+3PwbD8GCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: f/7N7Ppx595DvZ2da6grj5UizRViSUbnL42Gv1pW5fhrBaf3ayL5pXqpxqC1raW9zZVD2EyoTQVtUdRaNVjWBg==
-length: 1281
+edSignature: 9WAF4EeWemF02De67/ZUssIRDTmELFLj/HIZMke+SbHUsTObglCkS0qPYV4TUQuap0kxqiyq4bvYKA8PpG2pBw==
+length: 1318
 -->
