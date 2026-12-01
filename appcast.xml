@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.32</title>
-      <pubDate>Tue, 01 Dec 2026 15:17:25 +0000</pubDate>
-      <sparkle:version>112</sparkle:version>
-      <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
+      <title>Remark 0.1.33</title>
+      <pubDate>Tue, 01 Dec 2026 15:35:18 +0000</pubDate>
+      <sparkle:version>113</sparkle:version>
+      <sparkle:shortVersionString>0.1.33</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description>Исправили несколько ошибок.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.32/Remark-arm64.dmg" length="21322240" type="application/octet-stream" sparkle:edSignature="YbY7m0jJwbgz5p22vEf7wjhg+icO/aFxo1rsqgo2q/aep3aRXdIOVavZD/MstKkpqCUPbR+8aFdeDOpRlHWuBQ=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.33/Remark-arm64.dmg" length="21326336" type="application/octet-stream" sparkle:edSignature="OIA6ZJ4GEP5WGjFvOW5y1KPIjWmLqUZTl+/HGGp3JuzufvRkFhbyE7PrrrOmrvtePFWIyCEe25cafW0go22yCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +pG6LxLK0I9Zs+Y5Ug/N3VLTVwEPK5o0bIcOs2iObYoYWuB6MO9GkDqshvX9NXk6ycewO1/beHqsxFb6VtePCg==
+edSignature: u5ui7zW3L1k9NvkTmaFZX0ISGcskPwGSvmQt5m+b/4t95ATK8XHz0aovXtM3R6Pbho0DaRsfkWZVeu84oPM3DQ==
 length: 1109
 -->
