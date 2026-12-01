@@ -4,7 +4,7 @@
 
 ## Скачать
 
-[Remark 0.1.3 для Apple Silicon, macOS 14+](https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.3/Remark-arm64.dmg)
+[Скачать Remark для Apple Silicon, macOS 14+](https://github.com/NikkiVVVV/remark-releases/releases/latest/download/Remark-arm64.dmg)
 
 Откройте DMG, перенесите Remark в «Программы» и запускайте его оттуда.
 
