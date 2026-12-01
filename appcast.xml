@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.29</title>
-      <pubDate>Tue, 01 Dec 2026 11:57:15 +0000</pubDate>
-      <sparkle:version>109</sparkle:version>
-      <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
+      <title>Remark 0.1.31</title>
+      <pubDate>Tue, 01 Dec 2026 14:47:12 +0000</pubDate>
+      <sparkle:version>111</sparkle:version>
+      <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>Теперь Remark можно установить без кода приглашения.
+      <description>Исправили несколько ошибок.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.29/Remark-arm64.dmg" length="21332480" type="application/octet-stream" sparkle:edSignature="hufAWHH6C4SaN+nnWFopyBp6+Gz90qMgZ2sgh/m7YMIRws4a7RZ9j/sTzJsmfQlOzkhdSaEnjSQt2N14nl38DQ=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.31/Remark-arm64.dmg" length="21329408" type="application/octet-stream" sparkle:edSignature="wnqnVz0dtwwaV5UC1AaytqK7YLEMFSMu8uOuQWaQoUyv3z+NUmfAxqOjk8FnT1MiClTP9POl8hnI39AbUr2oCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +rJnCSrUtSN5NaVqhqxerjIUN6SdHLkGbPxf6q1eneQccktUZGyPpjdQkeInBnvIyxYed3EE73ekucDFu1cSBg==
-length: 1149
+edSignature: sslWoOkYS8NORiAN9+1nCFm+5yNMtRtm6SIH25BH+LrWShjVWtHYPHv0ajva+S/ZkjRdzHZM6kIW4kGy662qCQ==
+length: 1109
 -->
