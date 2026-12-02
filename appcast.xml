@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.35</title>
-      <pubDate>Wed, 02 Dec 2026 06:43:01 +0000</pubDate>
-      <sparkle:version>115</sparkle:version>
-      <sparkle:shortVersionString>0.1.35</sparkle:shortVersionString>
+      <title>Remark 0.1.36</title>
+      <pubDate>Wed, 02 Dec 2026 08:35:30 +0000</pubDate>
+      <sparkle:version>116</sparkle:version>
+      <sparkle:shortVersionString>0.1.36</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>При диктовке без выделения фраза «исправь это, если ты это правил» вставляется целиком.
+      <description>Исправили несколько ошибок
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.35/Remark-arm64.dmg" length="21328896" type="application/octet-stream" sparkle:edSignature="uaMHzVVniNmn26Wipkit2ujnir6fe05vX51bRXblJleXU3CYywcZbI+F1p1SPXQaK9o1CoUvixcsLn5FG6S5DA=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.36/Remark-arm64.dmg" length="21315584" type="application/octet-stream" sparkle:edSignature="ZLp0LqfuIUDH6yA2kINXKMKm5CxYgBVbov5AYzLMNSbw2TwNuPrRIg7SBjjUfc2jd0xBsAUjVS81bK2oXjnwBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: D6TasrVEocDOEerdN6GStJ6XSw/gbsfWqcOergaQ9kVQtU15pOYMoDZw1IlvggF3t/qyY+HCM4aSvMjMkMARBw==
-length: 1218
+edSignature: ER6AOiEdcjXBNGEn8pq+NsgpYEXyjfmv/ep4AGbyaKrl+AlN8726zarZzbhqzrdLod9p5QdUgPFcVHCdNoBBCw==
+length: 1108
 -->
