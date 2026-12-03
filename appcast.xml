@@ -4,17 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.37</title>
-      <pubDate>Wed, 02 Dec 2026 15:21:33 +0000</pubDate>
-      <sparkle:version>117</sparkle:version>
-      <sparkle:shortVersionString>0.1.37</sparkle:shortVersionString>
+      <title>Remark 0.1.38</title>
+      <pubDate>Thu, 03 Dec 2026 15:00:29 +0000</pubDate>
+      <sparkle:version>139</sparkle:version>
+      <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>Исправили несколько ошибок
+      <description sparkle:format="plain-text">Спасибо всем, кто тестирует Remark и присылает отзывы! По вашим сообщениям исправили несколько ошибок.
+
+• Ускорили правку текста через Codex.
+• Добавили в словарь 52 названия компонентов и 46 рабочих терминов. Диктуете «ботомшит» — получаете Bottom Sheet.
+• Теперь можно диктовать эмодзи и спецсимволы. Скажите «эмодзи огонёк» — появится 🔥, «длинное тире» — появится «—».
+• В длинных диктовках Remark начинает новый абзац после паузы.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.37/Remark-arm64.dmg" length="21318656" type="application/octet-stream" sparkle:edSignature="77N9Wt8uco1Cb2rBHkF9yortEej/KG/PtfwbjTyr8eWOT46ID0ctXbsEcTqp1goQbat4Ca5GNntIq10O1NGtCw=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.38/Remark-arm64.dmg" length="21489152" type="application/octet-stream" sparkle:edSignature="0JDpBbOOF4hrIe3IdZSXv0+gHUzHPCtUiki8P/89mw8QVz4OmDvWp6uuEMJTDNoirmqGfQq+5ZH8hYfgZVWuAQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: UisvZwwtRLQEmHB4wI5B3Z658eNWuSfhAG5rgKa/wyhDgNbRqamMRWF42E1ekWhUFM6mZoxSsc8/QGMGPJXRBQ==
-length: 1108
+edSignature: rz8OBlmRwVtPyp/WPzUIWri8w37a08E/B/h9PSKgAqKsHWRxciRiZF11vFabLFQ5MuSDz+fJ3ZWodYWQ6GQxAA==
+length: 1857
 -->
