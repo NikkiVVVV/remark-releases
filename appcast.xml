@@ -4,22 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.38</title>
-      <pubDate>Thu, 03 Dec 2026 15:00:29 +0000</pubDate>
-      <sparkle:version>139</sparkle:version>
-      <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
+      <title>Remark 0.1.39</title>
+      <pubDate>Tue, 08 Dec 2026 07:57:25 +0000</pubDate>
+      <sparkle:version>168</sparkle:version>
+      <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Спасибо всем, кто тестирует Remark и присылает отзывы! По вашим сообщениям исправили несколько ошибок.
+      <description sparkle:format="plain-text">В Remark появилась книжная полка 📚 Теперь видно, на какую книгу вы уже наговорили. 125 слов — и на полке появится «Репка».
 
-• Ускорили правку текста через Codex.
-• Добавили в словарь 52 названия компонентов и 46 рабочих терминов. Диктуете «ботомшит» — получаете Bottom Sheet.
-• Теперь можно диктовать эмодзи и спецсимволы. Скажите «эмодзи огонёк» — появится 🔥, «длинное тире» — появится «—».
-• В длинных диктовках Remark начинает новый абзац после паузы.
+Слова считаем на вашем Mac. В статистику отправляем, как часто вы пользуетесь Remark. Тексты и записи туда не попадают.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.38/Remark-arm64.dmg" length="21489152" type="application/octet-stream" sparkle:edSignature="0JDpBbOOF4hrIe3IdZSXv0+gHUzHPCtUiki8P/89mw8QVz4OmDvWp6uuEMJTDNoirmqGfQq+5ZH8hYfgZVWuAQ=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.39/Remark-arm64.dmg" length="22066688" type="application/octet-stream" sparkle:edSignature="6Eo3rdLW0eYe4vbe18SJUu3lnaRLc6Idq0+OKPBlDG6PAwjm7uVB2FivxZ45rmBtE1xJPQi5PLJQ5CMv6lV5CA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rz8OBlmRwVtPyp/WPzUIWri8w37a08E/B/h9PSKgAqKsHWRxciRiZF11vFabLFQ5MuSDz+fJ3ZWodYWQ6GQxAA==
-length: 1857
+edSignature: gWZhBhFGMvflLdoDqB4U8UYTOJezdVWkdG9VD5dWjIGcSwpayOZtNI1W44+Mr1F6jc2RjpsulKRbdTJB/pkxBA==
+length: 1509
 -->
