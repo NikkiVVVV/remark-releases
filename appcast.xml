@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.41</title>
-      <pubDate>Tue, 08 Dec 2026 09:46:24 +0000</pubDate>
-      <sparkle:version>170</sparkle:version>
-      <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
+      <title>Remark 0.1.42</title>
+      <pubDate>Tue, 08 Dec 2026 15:42:40 +0000</pubDate>
+      <sparkle:version>175</sparkle:version>
+      <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Починили правку текста через ⌘E и голосом. Если Codex не успевает за шесть секунд, вычитку подхватывает сервер Remark.
+      <description sparkle:format="plain-text">После диктовки Remark быстрее возвращает то, что было в буфере обмена. Добавили варианты произношения PNG и поправили «маркетинговую кампанию» в словаре. На книжной полке теперь виден край следующей книги.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.41/Remark-arm64.dmg" length="22065152" type="application/octet-stream" sparkle:edSignature="XJfpe0ifwq2FiGULJ17fBzuB9bBTA7f9fkIbbD+lhTGZbkQrdczQt8Cn7mNZUJhbFMJUMB3HS65gDjwhWzl4Bw=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.42/Remark-arm64.dmg" length="22067712" type="application/octet-stream" sparkle:edSignature="Mk/nZdYN81FFWo6HDw94gj5Etr1eHnj6WaQs0bgvufxf5nd57lWeleirfKHACk5ZXBFVvB4OifvcLwRQixehCA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: X3adKPKqFYICxP9s01knnFuCGbz1f5e9MyCrDcDub+ieOrK3wg3oGSTDF8jJnsQvwP/9/nuzm1KnjIy9CD1ECg==
-length: 1291
+edSignature: U1EtzrsctifVHCxTwlVToQYdTHY2LCzdiY/DXHVgWdWMoniBcBHEPPEb7DCv0IYBaEJ47gK25R7f9Jq14TgbDQ==
+length: 1455
 -->
