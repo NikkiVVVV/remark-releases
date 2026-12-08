@@ -4,19 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.39</title>
-      <pubDate>Tue, 08 Dec 2026 07:57:25 +0000</pubDate>
-      <sparkle:version>168</sparkle:version>
-      <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
+      <title>Remark 0.1.41</title>
+      <pubDate>Tue, 08 Dec 2026 09:46:24 +0000</pubDate>
+      <sparkle:version>170</sparkle:version>
+      <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">В Remark появилась книжная полка 📚 Теперь видно, на какую книгу вы уже наговорили. 125 слов — и на полке появится «Репка».
-
-Слова считаем на вашем Mac. В статистику отправляем, как часто вы пользуетесь Remark. Тексты и записи туда не попадают.
+      <description sparkle:format="plain-text">Починили правку текста через ⌘E и голосом. Если Codex не успевает за шесть секунд, вычитку подхватывает сервер Remark.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.39/Remark-arm64.dmg" length="22066688" type="application/octet-stream" sparkle:edSignature="6Eo3rdLW0eYe4vbe18SJUu3lnaRLc6Idq0+OKPBlDG6PAwjm7uVB2FivxZ45rmBtE1xJPQi5PLJQ5CMv6lV5CA=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.41/Remark-arm64.dmg" length="22065152" type="application/octet-stream" sparkle:edSignature="XJfpe0ifwq2FiGULJ17fBzuB9bBTA7f9fkIbbD+lhTGZbkQrdczQt8Cn7mNZUJhbFMJUMB3HS65gDjwhWzl4Bw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gWZhBhFGMvflLdoDqB4U8UYTOJezdVWkdG9VD5dWjIGcSwpayOZtNI1W44+Mr1F6jc2RjpsulKRbdTJB/pkxBA==
-length: 1509
+edSignature: X3adKPKqFYICxP9s01knnFuCGbz1f5e9MyCrDcDub+ieOrK3wg3oGSTDF8jJnsQvwP/9/nuzm1KnjIy9CD1ECg==
+length: 1291
 -->
