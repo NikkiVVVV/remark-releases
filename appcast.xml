@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.42</title>
-      <pubDate>Tue, 08 Dec 2026 15:42:40 +0000</pubDate>
-      <sparkle:version>175</sparkle:version>
-      <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
+      <title>Remark 0.1.43</title>
+      <pubDate>Wed, 09 Dec 2026 17:22:22 +0000</pubDate>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>0.1.43</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">После диктовки Remark быстрее возвращает то, что было в буфере обмена. Добавили варианты произношения PNG и поправили «маркетинговую кампанию» в словаре. На книжной полке теперь виден край следующей книги.
+      <description sparkle:format="plain-text">Обновили шаг про комментарии в онбординге. Теперь видно, как отметка со скриншотом попадает к ИИ-агенту. Поправили запись сумм в диктовке. Скажите «до трёх тысяч» — Remark напишет «до 3000».
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.42/Remark-arm64.dmg" length="22067712" type="application/octet-stream" sparkle:edSignature="Mk/nZdYN81FFWo6HDw94gj5Etr1eHnj6WaQs0bgvufxf5nd57lWeleirfKHACk5ZXBFVvB4OifvcLwRQixehCA=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.43/Remark-arm64.dmg" length="22141952" type="application/octet-stream" sparkle:edSignature="/G9LtenoXHIFD/mFYnCa5J60DYuDmlCmXz3R8W2BnU9pWwLFeyHrt0JTTEuiq4r58UI1U4XwC+FQqo2ilUxeCw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U1EtzrsctifVHCxTwlVToQYdTHY2LCzdiY/DXHVgWdWMoniBcBHEPPEb7DCv0IYBaEJ47gK25R7f9Jq14TgbDQ==
-length: 1455
+edSignature: BfDmN8TteVlsWpJrFh/wUuvq0EqLRCv4aEchM03K9Kndl1p/PPRnz6F23Nf1SSv+rPka/hLa39FdP9Br2dK0DQ==
+length: 1423
 -->
