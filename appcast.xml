@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.43</title>
-      <pubDate>Wed, 09 Dec 2026 17:22:22 +0000</pubDate>
-      <sparkle:version>179</sparkle:version>
-      <sparkle:shortVersionString>0.1.43</sparkle:shortVersionString>
+      <title>Remark 0.1.44</title>
+      <pubDate>Wed, 09 Dec 2026 18:23:23 +0000</pubDate>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>0.1.44</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Обновили шаг про комментарии в онбординге. Теперь видно, как отметка со скриншотом попадает к ИИ-агенту. Поправили запись сумм в диктовке. Скажите «до трёх тысяч» — Remark напишет «до 3000».
+      <description sparkle:format="plain-text">Диктовка лучше разделяет русские слова. «К пятнице» снова пишется в два слова.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.43/Remark-arm64.dmg" length="22141952" type="application/octet-stream" sparkle:edSignature="/G9LtenoXHIFD/mFYnCa5J60DYuDmlCmXz3R8W2BnU9pWwLFeyHrt0JTTEuiq4r58UI1U4XwC+FQqo2ilUxeCw=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.44/Remark-arm64.dmg" length="22141952" type="application/octet-stream" sparkle:edSignature="IxXMDuHW47fsXwccyLcDE5Sb4s/4tiwqBkFGsCGL+YbbfBAkZzXHggK1+gIT28k1WO4atBpjVCuYPEoXpGN3Dg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: BfDmN8TteVlsWpJrFh/wUuvq0EqLRCv4aEchM03K9Kndl1p/PPRnz6F23Nf1SSv+rPka/hLa39FdP9Br2dK0DQ==
-length: 1423
+edSignature: clMIbw8lFxqU7PDTeT1HZoSJyIJz2kxBW/yFKn+ClLOMFE97CTk3URtOf7+WERKZFJoYDeE7PuHzbt3W3+v8Cg==
+length: 1229
 -->
