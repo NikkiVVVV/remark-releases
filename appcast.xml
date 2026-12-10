@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.44</title>
-      <pubDate>Wed, 09 Dec 2026 18:23:23 +0000</pubDate>
-      <sparkle:version>181</sparkle:version>
-      <sparkle:shortVersionString>0.1.44</sparkle:shortVersionString>
+      <title>Remark 0.1.45</title>
+      <pubDate>Thu, 10 Dec 2026 07:39:22 +0000</pubDate>
+      <sparkle:version>182</sparkle:version>
+      <sparkle:shortVersionString>0.1.45</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Диктовка лучше разделяет русские слова. «К пятнице» снова пишется в два слова.
+      <description sparkle:format="plain-text">Первая диктовка из обучения теперь учитывается в статистике на главной. До первой диктовки все четыре показателя равны нулю.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.44/Remark-arm64.dmg" length="22141952" type="application/octet-stream" sparkle:edSignature="IxXMDuHW47fsXwccyLcDE5Sb4s/4tiwqBkFGsCGL+YbbfBAkZzXHggK1+gIT28k1WO4atBpjVCuYPEoXpGN3Dg=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.45/Remark-arm64.dmg" length="22141952" type="application/octet-stream" sparkle:edSignature="dbBgbRwWfvHrlmpwX/fycJnyDsrzC1onGihwU7w6jn8/cRO5hG9snzZ0FJTwmbcB/gC0sHEoTBj1TYSOLwShDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: clMIbw8lFxqU7PDTeT1HZoSJyIJz2kxBW/yFKn+ClLOMFE97CTk3URtOf7+WERKZFJoYDeE7PuHzbt3W3+v8Cg==
-length: 1229
+edSignature: Lg+Z7795syBun7C5+WJbSQEEwb7NvW2A+cmmbkV2pTBouWNNLq/hvqGdee+iQsx4N/vTNpUrJ67kdDk8kGcWDA==
+length: 1315
 -->
