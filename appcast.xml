@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.45</title>
-      <pubDate>Thu, 10 Dec 2026 07:39:22 +0000</pubDate>
-      <sparkle:version>182</sparkle:version>
-      <sparkle:shortVersionString>0.1.45</sparkle:shortVersionString>
+      <title>Remark 0.1.46</title>
+      <pubDate>Thu, 10 Dec 2026 10:05:54 +0000</pubDate>
+      <sparkle:version>183</sparkle:version>
+      <sparkle:shortVersionString>0.1.46</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Первая диктовка из обучения теперь учитывается в статистике на главной. До первой диктовки все четыре показателя равны нулю.
+      <description sparkle:format="plain-text">Исправили чтение выделенного текста в новых версиях Codex. Нажмите ⌘E, чтобы поправить выделение.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.45/Remark-arm64.dmg" length="22141952" type="application/octet-stream" sparkle:edSignature="dbBgbRwWfvHrlmpwX/fycJnyDsrzC1onGihwU7w6jn8/cRO5hG9snzZ0FJTwmbcB/gC0sHEoTBj1TYSOLwShDA=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.46/Remark-arm64.dmg" length="22144000" type="application/octet-stream" sparkle:edSignature="S2IuNRlvWJR24G5B8SmdsJ/qW8mS9lITY0c/VMMLVKdDR3Fsgmy02nISlTlGAOjFaZUPvuB+ggx5HJ4JD6i5AQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Lg+Z7795syBun7C5+WJbSQEEwb7NvW2A+cmmbkV2pTBouWNNLq/hvqGdee+iQsx4N/vTNpUrJ67kdDk8kGcWDA==
-length: 1315
+edSignature: gvJfUjuCG1hWgctS7TWHDS7pCRSk4RXpl9ztqsvT/nXu4usTbNBHi9eg8H3kv/dceWc2kNx53DAv1p6NKf6wBg==
+length: 1260
 -->
