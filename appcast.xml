@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.46</title>
-      <pubDate>Thu, 10 Dec 2026 10:05:54 +0000</pubDate>
-      <sparkle:version>183</sparkle:version>
-      <sparkle:shortVersionString>0.1.46</sparkle:shortVersionString>
+      <title>Remark 0.1.47</title>
+      <pubDate>Mon, 28 Dec 2026 07:45:44 +0000</pubDate>
+      <sparkle:version>199</sparkle:version>
+      <sparkle:shortVersionString>0.1.47</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Исправили чтение выделенного текста в новых версиях Codex. Нажмите ⌘E, чтобы поправить выделение.
+      <description sparkle:format="plain-text">Снизили нагрузку на процессор на главной. Когда вы прокручиваете страницу до календаря или сворачиваете окно, баннер ставит анимацию на паузу.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.46/Remark-arm64.dmg" length="22144000" type="application/octet-stream" sparkle:edSignature="S2IuNRlvWJR24G5B8SmdsJ/qW8mS9lITY0c/VMMLVKdDR3Fsgmy02nISlTlGAOjFaZUPvuB+ggx5HJ4JD6i5AQ=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.47/Remark-arm64.dmg" length="22152192" type="application/octet-stream" sparkle:edSignature="tVXKnJqbAbefQr9yWbivtzDi65u1/kav44DKrbCMJcX2RrCANrFvIWX3nS1nsnJJWkfv8r6qBPVZYsr2ohSgDg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: gvJfUjuCG1hWgctS7TWHDS7pCRSk4RXpl9ztqsvT/nXu4usTbNBHi9eg8H3kv/dceWc2kNx53DAv1p6NKf6wBg==
-length: 1260
+edSignature: ce6eYoQHiPgLpXMKzCIcnt9LagTrqMknA4DeliV6z1xRMgCUZRQJkssBATQQL/T5q21t/JmFPljpGw8biGrwDQ==
+length: 1348
 -->
