@@ -4,17 +4,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Remark</title>
     <item>
-      <title>Remark 0.1.47</title>
-      <pubDate>Mon, 28 Dec 2026 07:45:44 +0000</pubDate>
-      <sparkle:version>199</sparkle:version>
-      <sparkle:shortVersionString>0.1.47</sparkle:shortVersionString>
+      <title>Remark 0.1.48</title>
+      <pubDate>Mon, 28 Dec 2026 08:18:04 +0000</pubDate>
+      <sparkle:version>200</sparkle:version>
+      <sparkle:shortVersionString>0.1.48</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Снизили нагрузку на процессор на главной. Когда вы прокручиваете страницу до календаря или сворачиваете окно, баннер ставит анимацию на паузу.
+      <description sparkle:format="plain-text">Добавили немного новогоднего настроения ❄️ Расширили словарь, улучшили правку текста и снизили нагрузку на Mac.
 </description>
-      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.47/Remark-arm64.dmg" length="22152192" type="application/octet-stream" sparkle:edSignature="tVXKnJqbAbefQr9yWbivtzDi65u1/kav44DKrbCMJcX2RrCANrFvIWX3nS1nsnJJWkfv8r6qBPVZYsr2ohSgDg=="></enclosure>
+      <enclosure url="https://github.com/NikkiVVVV/remark-releases/releases/download/v0.1.48/Remark-arm64.dmg" length="22268928" type="application/octet-stream" sparkle:edSignature="+UbOgvwEjtC7NmrzZl70p2L81TyhYl4lPJJwhdDS5UA5owRBhwEnQAPoLs6L5rVF/pP+PyyoH+sP0q/0hwpWDQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ce6eYoQHiPgLpXMKzCIcnt9LagTrqMknA4DeliV6z1xRMgCUZRQJkssBATQQL/T5q21t/JmFPljpGw8biGrwDQ==
-length: 1348
+edSignature: YcQGki3IhJwGqitM+q0tb8WmiXdkPQLqyjVS3evWuxOLMYGhwxdO5hP2wJZTDrtV12p7tK4/H85TfA6C4w6fBA==
+length: 1291
 -->
